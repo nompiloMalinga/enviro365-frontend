@@ -1,59 +1,64 @@
-# Enviro365Frontend
+# Enviro365 Investments Frontend
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.2.1.
+An Angular web application for Enviro365 Investments that allows investors to manage portfolios, process withdrawals, and generate withdrawal reports.
 
-## Development server
+## Features
 
-To start a local development server, run:
+### Investor Management
+- **Load Investor** — register a new investor with one or more investment products
+- **View Investor Portfolio** — search and view an investor's full portfolio including product balances
+- **View All Investors** — paginated table listing all registered investors
 
-```bash
-ng serve
-```
+### Withdrawal
+- Process withdrawal requests for a selected investor and product
+- Enforces business rules at the UI level (required fields, valid amounts)
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+### History
+- Paginated table displaying full withdrawal history with product, amount, date, and status
 
-## Code scaffolding
+### CSV Report
+- Select an investor from a dropdown and download their withdrawal statement as a CSV file
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Tech Stack
+- Angular
+- Angular Material (mat-card, mat-table, mat-select, mat-form-field, mat-paginator)
+- TypeScript
+- Reactive Forms with validation
+- RxJS
 
-```bash
-ng generate component component-name
-```
+## Validation
+- Required field validation on all forms
+- Dropdown selection by investor ID to avoid ambiguity from duplicate names
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Setup
+1. Clone the repository
+2. Run `npm install`
+3. Ensure the backend is running on `http://localhost:8080`
+4. Run `ng serve`
+5. Navigate to `http://localhost:4200`
 
-```bash
-ng generate --help
-```
+## Backend
+Built with Spring Boot — [View Backend Repository](https://github.com/nompiloMalinga/-enviro365/tree/main)
 
-## Building
+## Screen shots
 
-To build the project run:
+### Dashboard
+![Dashboard](./screenshots/dashboard.png)
 
-```bash
-ng build
-```
+### Load Investor
+![Load Investor](./screenshots/load-investor.png)
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+### View Portfolio
+![Portfolio](./screenshots/portfolio.png)
 
-## Running unit tests
+### All Investors
+![All Investors](./screenshots/all-investors.png)
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+### Withdrawal
+![Withdrawal](./screenshots/withdrawal.png)
 
-```bash
-ng test
-```
+### Withdrawal History
+![History](./screenshots/history.png)
 
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+### CSV Report
+![CSV Report](./screenshots/csv-report.png)
